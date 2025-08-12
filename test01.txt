@@ -1,0 +1,1 @@
+dummy file, creating after adding branch restrictions for dev env which will restrict direct commits over branch dev-1.0.0 and scan-1.0.0 and also for minor versions.
